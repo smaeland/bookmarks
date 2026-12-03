@@ -63,6 +63,8 @@ CERN / ATLAS:
       url: https://e-groups.cern.ch/e-groups/EgroupsSearchForm.do
     - title: ATLAS Search and documentation
       url: https://atlas-search.docs.cern.ch/
+    - title: CERN account manager
+      url: https://users-portal.web.cern.ch/
 
 MDN TES:
   collapsed: false
