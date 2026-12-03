@@ -102,7 +102,7 @@ Resources:
 
 Courses:
   links:
-    - title: CERN501
+    - title: CER501
       url: https://www.hvl.no/en/studies-at-hvl/study-programmes/courses/cer501
 
 Anomaly detection:
@@ -162,7 +162,7 @@ DAT255 / 158:
     - title: AI assistant dashboard
       url: https://agreeable-glacier-0cf993403.5.azurestaticapps.net/
       icon: icons/default.svg
-    - title: Chollet <it>Deep Learning</it> notebooks
+    - title: Chollet Deep Learning notebooks
       url: https://github.com/fchollet/deep-learning-with-python-notebooks/tree/master
     - title: DAT255 lecture notes
       url: https://hvl-ml.github.io/DAT255/

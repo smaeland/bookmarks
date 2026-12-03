@@ -119,7 +119,11 @@ document.addEventListener('DOMContentLoaded', () => {
     header.className = 'accordion-header';
     
     const button = document.createElement('button');
-    button.className = 'accordion-button';
+    button.className = collapsed
+      ? 'accordion-button collapsed'
+      : 'accordion-button';
+    button.setAttribute('aria-expanded', String(!collapsed));
+    button.setAttribute('aria-controls', sectionId);
     button.textContent = name;
     button.setAttribute('data-bs-toggle', 'collapse');
     button.setAttribute('data-bs-target', ('#' + sectionId));
